@@ -99,7 +99,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         </div>
 
         <div className="p-4 border-t border-white/5 flex items-center gap-3">
-          <UserButton afterSignOutUrl="/" />
+          <UserButton />
           {!isCollapsed && (
             <div className="flex flex-col">
               <span className="text-xs font-medium text-zinc-300">My Account</span>
