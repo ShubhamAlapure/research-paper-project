@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-openai
+langchain-community
+chromadb
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+PyMuPDF
+sqlalchemy
+psycopg2-binary
+tiktoken
+openai
+pinecone-client
